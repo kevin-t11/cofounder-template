@@ -1,0 +1,397 @@
+[
+  {
+    "url": "https://docs.cofounder.co/pricing",
+    "title": "Pricing | Cofounder Docs",
+    "description": "Credits, top-ups, and monthly cost estimates."
+  },
+  {
+    "url": "https://cofounder.co/pricing",
+    "title": "Pricing \u2014 Cofounder",
+    "description": "Cofounder costs $40 per month per company and includes $40 in usage credits each month. Your agent can use Cofounder's company tools and managed services."
+  },
+  {
+    "url": "https://cofounder.co",
+    "title": "Cofounder lets you run an entire company with AI",
+    "description": "Cofounder lets you run an entire company with AI. Start with an AI roadmap, then hand off engineering, sales, marketing, design, finance, and ops to agents."
+  },
+  {
+    "url": "https://cofounder.co/how-to/start",
+    "title": "How To Start A Company - Cofounder",
+    "description": "Everyone should try to start a company at some point in their lives. It's hard, takes a while to pay off, and sometimes comes with significant risks. But you end up with something you built yourself. The real question is whether it's the right time for you to make an attempt."
+  },
+  {
+    "url": "https://cofounder.co/research",
+    "title": "Cofounder Research",
+    "description": "Cofounder Research What we learn from building and running Cofounder. The methods, measurements and trade-offs behind our engineering decisions."
+  },
+  {
+    "url": "https://cofounder.co/research/sandbox-providers",
+    "title": "Choosing a sandbox provider: lessons from 13,000 launches",
+    "description": "Choosing a sandbox provider: lessons from 13,000 launches Nick Anthony - GIC Engineering November 2026 At GIC, we\u2019ve launched hundreds of thousands of sandboxes for agents. We\u2019ve spent a lot of hours building a seamless coupling of agents to sandboxes. We\u2019ve also been burned by environments that looked good on paper and struggled when we put them to work. Sandbox providers love to ..."
+  },
+  {
+    "url": "https://cofounder.co/students",
+    "title": "Cofounder for College Students",
+    "description": "College students can use Cofounder agents to build, launch, and grow a real company from campus with student bonus credits and discounts."
+  },
+  {
+    "url": "https://cofounder.co/incorporation",
+    "title": "Online Company Incorporation with AI \u2014 Cofounder",
+    "description": "Incorporate your company online through Ramp inside Cofounder. Use AI-guided setup while you control approvals, attestations, and final review. Start today."
+  },
+  {
+    "url": "https://cofounder.co/alternatives/cofounder-vs-polsia"
+  },
+  {
+    "url": "https://cofounder.co/alternatives/cofounder-vs-lovable"
+  },
+  {
+    "url": "https://cofounder.co/alternatives/cofounder-vs-replit"
+  },
+  {
+    "url": "https://cofounder.co/alternatives/cofounder-vs-flutterflow"
+  },
+  {
+    "url": "https://cofounder.co/alternatives/cofounder-vs-bolt"
+  },
+  {
+    "url": "https://cofounder.co/alternatives/cofounder-vs-v0"
+  },
+  {
+    "url": "https://cofounder.co/alternatives/cofounder-vs-claude-code"
+  },
+  {
+    "url": "https://cofounder.co/alternatives/cofounder-vs-cursor"
+  },
+  {
+    "url": "https://cofounder.co/alternatives/cofounder-vs-codex"
+  },
+  {
+    "url": "https://cofounder.co/alternatives/cofounder-vs-ai-sdr"
+  },
+  {
+    "url": "https://cofounder.co/alternatives/cofounder-vs-ai-cmo"
+  },
+  {
+    "url": "https://cofounder.co/alternatives/cofounder-vs-base44"
+  },
+  {
+    "url": "https://cofounder.co/alternatives/cofounder-vs-locus"
+  },
+  {
+    "url": "https://cofounder.co/alternatives/cofounder-vs-naive"
+  },
+  {
+    "url": "https://cofounder.co/resources",
+    "title": "Resources \u2014 Cofounder",
+    "description": "95,000 agents powering 6,959 companies - Cofounder is helping founders from day one. Run an entire company with AI"
+  },
+  {
+    "url": "https://cofounder.co/how-to"
+  },
+  {
+    "url": "https://cofounder.co/privacy-policy",
+    "title": "Privacy Policy \u2014 Cofounder",
+    "description": "How GIC Technologies, Inc. collects, uses, and protects your information."
+  },
+  {
+    "url": "https://cofounder.co/terms",
+    "title": "Terms of Service GIC Technologies, Inc.",
+    "description": "These Terms of Service (the \"Terms\") govern access to and use of the AI-agent orchestration platform branded as Cofounder, available at ..."
+  },
+  {
+    "url": "https://cofounder.co/support"
+  },
+  {
+    "url": "https://cofounder.co/how-to/build",
+    "title": "How to build with Cofounder \u2014 Cofounder",
+    "description": "From spec to deployment: scaffolding the codebase, wiring CI, and running real infrastructure."
+  },
+  {
+    "url": "https://cofounder.co/how-to/sell",
+    "title": "How to sell with Cofounder \u2014 Cofounder",
+    "description": "Brand, ICP, outreach, and a sales motion you can actually run end-to-end."
+  },
+  {
+    "url": "https://cofounder.co/how-to/scale"
+  },
+  {
+    "url": "https://cofounder.co/resources/cofounder-partners-with-ramp-to-offer-incorporation",
+    "title": "Cofounder and Ramp bring incorporation to founders",
+    "description": "Founders can incorporate through Ramp inside Cofounder today, with a broader partnership aimed at agentic finance over time."
+  },
+  {
+    "url": "https://cofounder.co/resources/yohei-nakajima-activegraph-cofounder",
+    "title": "Yohei Nakajima is building ActiveGraph with Cofounder",
+    "description": "Y ohei Nakajima is a venture capitalist at Untapped Capital and the creator of BabyAGI, one of the earliest and most influential autonomous agent projects. In May 2026, he used Cofounder to build ActiveGraph, his new open source runtime for building auditable, forkable AI agents. Yohei occupies an unusual position in the AI ecosystem. His day job is venture capital, but his hobby is building ..."
+  },
+  {
+    "url": "https://cofounder.co/resources/daria-ansh-veery-safer-cosmetic-dentistry",
+    "title": "Daria Ansh, Founder of Veery, is building safer cosmetic ...",
+    "description": "D aria Ansh is the CEO and solo founder of Veery, an AI platform that helps people access safe and affordable cosmetic dentistry. We selected Daria out of a pool of over 3,000 applicants to be one of our first ever General Intelligence Fellows to build Veery on Cofounder. Daria immigrated to the United States to study data science, moved to San Francisco, and spent the better part of a decade ..."
+  },
+  {
+    "url": "https://cofounder.co/resources/introducing-cofounder-2",
+    "title": "Announcing Cofounder 2: Run an entire company with AI",
+    "description": "C ofounder 2 is the infrastructure for the one person billion dollar company - orchestrating agents across engineering, sales, marketing, ops, and design. It is the operating system for your whole business - handling everything from shipping features and discovering leads to writing and distributing content. With Cofounder, you can build a company as a solo founder. We built it around three ..."
+  },
+  {
+    "url": "https://cofounder.co/resources/an-update-on-cofounder-1"
+  },
+  {
+    "url": "https://cofounder.co/resources/agent-native-engineering"
+  },
+  {
+    "url": "https://cofounder.co/resources/cofounder-1-5-seed-round"
+  },
+  {
+    "url": "https://docs.cofounder.co",
+    "title": "Cofounder Docs: Introduction",
+    "description": "CofounderOS gives your AI agent the tools to run a company: code and deploys, databases, domains, email, phone, payments, the CRM, and ads."
+  },
+  {
+    "url": "https://app.cofounder.co/login",
+    "title": "Cofounder - Run an entire company with agents",
+    "description": "Cofounder builds and runs the operational systems behind your company, so you can focus on the work that moves it forward."
+  },
+  {
+    "url": "https://docs.cto.cofounder.co",
+    "title": "Cofounder Docs: Introduction",
+    "description": "CofounderOS gives your AI agent the tools to run a company: code and deploys, databases, domains, email, phone, payments, the CRM, and ads."
+  },
+  {
+    "url": "https://app.cofounder.co/onboarding/step6",
+    "title": "Cofounder OS",
+    "description": "The dashboard for Cofounder OS Start autonomous companies Continue with Google Continue with GitHub"
+  },
+  {
+    "url": "https://docs.cofounder.co/introduction",
+    "title": "Introduction | Cofounder Docs",
+    "description": "Give your AI agent the tools to run a company. Connect Claude, ChatGPT, Codex, Cursor, or any coding agent to CofounderOS through MCP or the cofounder CLI."
+  },
+  {
+    "url": "https://docs.cofounder.co/dashboard/overview",
+    "title": "Dashboard Overview | Cofounder Docs",
+    "description": "Answer what your agent needs from you, read the company's mail, contacts, files, and money, and change settings in the CofounderOS dashboard."
+  },
+  {
+    "url": "https://docs.cofounder.co/llms.txt",
+    "title": "docs.cofounder.co",
+    "description": "> Standalone docs site for the Superoptimizers-hosted Cofounder documentation. ## Documentation"
+  },
+  {
+    "url": "https://docs.cofounder.co/get-started/quickstart",
+    "title": "Quickstart | Cofounder Docs",
+    "description": "Go from a connected agent to a set-up company with its first task, in four prompts."
+  },
+  {
+    "url": "https://docs.cofounder.co/guide/verifiers",
+    "title": "Verifiers | Cofounder Docs",
+    "description": "Create or improve social carousels, videos, copy, website designs and market strategy from context and optional content."
+  },
+  {
+    "url": "https://app.cofounder.co/new-onboarding/step4",
+    "title": "Cofounder OS",
+    "description": "The dashboard for Cofounder OS Start autonomous companies Continue with Google Continue with GitHub"
+  },
+  {
+    "url": "https://cofounder.co/llms.txt",
+    "title": "cofounder.co",
+    "description": "> Cofounder gives your chosen AI agent company tools and managed services through MCP, CLI, and API, including email, CRM, research, billing, repositories, deployments, and databases. Use this file as a curated map to the official Cofounder site. Static site pages expose AI-readable Markdown through the `*.html.md` convention; content-backed guide chapters and resource articles expose ..."
+  },
+  {
+    "url": "https://app.cofounder.co/os/login",
+    "title": "Cofounder OS",
+    "description": "The dashboard for Cofounder OS Start autonomous companies Continue with Google Continue with GitHub"
+  },
+  {
+    "url": "https://docs.cofounder.co/guide/cards",
+    "title": "Cards | Cofounder Docs",
+    "description": "Issue single-use or recurring virtual cards, configure auto-approval budgets, and reveal checkout details."
+  },
+  {
+    "url": "https://app.cofounder.co/onboarding/step4",
+    "title": "Cofounder OS",
+    "description": "The dashboard for Cofounder OS By continuing you agree to our and ."
+  },
+  {
+    "url": "https://docs.cofounder.co/settings/company-context",
+    "title": "Company Context",
+    "description": "Use Settings > Organization > Company Context to import useful company knowledge from another AI tool into Cofounder. This is useful when ChatGPT, Claude, or ..."
+  },
+  {
+    "url": "https://app.cofounder.co/os/setup/chatgpt",
+    "title": "Add Cofounder to ChatGPT",
+    "description": "Step-by-step guide to adding Cofounder to ChatGPT on the web as a custom MCP server. AI agents: this page includes the full instructions and exact values."
+  },
+  {
+    "url": "https://docs.cofounder.co/ownership-access-continuity",
+    "title": "Ownership, Access, and Continuity",
+    "description": "Repositories in a Cofounder-managed GitHub organization. Repository access is separate from ownership of the organization. Managed Vercel projects, Projects in ..."
+  },
+  {
+    "url": "https://docs.cofounder.co/managed-services/supabase",
+    "title": "Supabase",
+    "description": "Understand how the managed Supabase project is created and what Cofounder configures automatically. Supabase. Your product database, authentication, and storage ..."
+  },
+  {
+    "url": "https://docs.cofounder.co/advanced/mpp-payments",
+    "title": "Pay Cofounder with MPP",
+    "description": "Buy company credits from a Machine Payments Protocol wallet, then spend them on Cofounder services like company research."
+  },
+  {
+    "url": "https://docs.cofounder.co/agents/custom-agents",
+    "title": "Custom Agents",
+    "description": "Cofounder can automatically match work to the most appropriate custom agent in your workspace. A support request can go to a support agent; A launch request can ..."
+  },
+  {
+    "url": "https://docs.cto.cofounder.co/guide/verifiers",
+    "title": "Verifiers",
+    "description": "Content uses independent JEV checks alongside agent inspection; the other verifiers use agent evaluation. Website runs also include an implementation handoff ..."
+  },
+  {
+    "url": "https://docs.cto.cofounder.co/guide/design",
+    "title": "Design",
+    "description": "Give your agent a website, and it records that site's design system so new sites, assets, and campaigns match it. The design system covers colors, ..."
+  },
+  {
+    "url": "https://docs.cto.cofounder.co/guide/people",
+    "title": "People",
+    "description": "Find hiring candidates or prospects from a plain description, check the evidence for each match, and save the ones you want to the CRM."
+  },
+  {
+    "url": "https://app.cofounder.co/os/developer",
+    "title": "Cofounder OS",
+    "description": "The dashboard for Cofounder OS Start autonomous companies Continue with Google Continue with GitHub"
+  },
+  {
+    "url": "https://docs.cofounder.co/settings/notifications",
+    "title": "Notifications | Cofounder Docs",
+    "description": "Control email notifications and desktop alerts for completed work, approvals, and account updates."
+  },
+  {
+    "url": "https://docs.cofounder.co/guide/managed-setup",
+    "title": "Managed Setup | Cofounder Docs",
+    "description": "One setup run gives your company a code repository, a hosted app, a database with sign-in, analytics, a company inbox, a Stripe test sandbox, and a roadmap."
+  },
+  {
+    "url": "https://docs.cofounder.co/advanced/api-keys-and-scripting",
+    "title": "API Keys and Scripting | Cofounder Docs",
+    "description": "API Keys and Scripting Give agents, CI jobs, and scripts their own company API key so they run without a browser login, and parse the CLI's JSON output."
+  },
+  {
+    "url": "https://app.cofounder.co/new-onboarding/step7",
+    "title": "Cofounder OS",
+    "description": "The dashboard for Cofounder OS Start autonomous companies Continue with Google Continue with GitHub"
+  },
+  {
+    "url": "https://docs.cofounder.co/get-started/connect-an-agent",
+    "title": "Connect an Agent | Cofounder Docs",
+    "description": "Connect through MCP if your agent runs in Claude, ChatGPT, Codex, Cursor, or VS Code. Connect through the CLI if your agent runs commands in a terminal, or for scripts and CI. Both give your agent the same tools, and you can use both."
+  },
+  {
+    "url": "https://docs.cofounder.co/dashboard/home",
+    "title": "Home | Cofounder Docs",
+    "description": "Home shows what your agent needs from you and a summary of money, pipeline, and progress. It's the first screen for each company. The Home tile on the rail shows a badge with the number of things waiting on you. Needs You Reviews and approvals your agent has asked you for are listed under Current Tasks. The Needs you card shows how many are waiting, and also lists roadmap milestones that are ..."
+  },
+  {
+    "url": "https://docs.cofounder.co/guide/ads",
+    "title": "Ads | Cofounder Docs",
+    "description": "Run paid ads on the ad accounts your company already has. Connect them, research what works, create campaigns, cap spending, and track results."
+  },
+  {
+    "url": "https://app.cofounder.co/onboarding/step2",
+    "title": "Cofounder OS",
+    "description": "The dashboard for Cofounder OS By continuing you agree to our and ."
+  },
+  {
+    "url": "https://docs.cofounder.co/guide/analytics-dashboard",
+    "title": "Analytics Dashboard | Cofounder Docs",
+    "description": "Keep the numbers you watch on the Analytics page's Custom tab, as one report file your agent and you both edit."
+  },
+  {
+    "url": "https://docs.cofounder.co/guide/deploy-and-operate",
+    "title": "Deploy and Operate | Cofounder Docs",
+    "description": "Change your product's code, bring your own repository, deploy, and run its database and secrets."
+  },
+  {
+    "url": "https://docs.cofounder.co/get-started/how-your-agent-works",
+    "title": "How Your Agent Works | Cofounder Docs",
+    "description": "What your agent does with CofounderOS through MCP or the CLI: which company it picks, which guides it reads, what it asks you before acting, and how it reports progress."
+  },
+  {
+    "url": "https://docs.cofounder.co/guide/watch-it-run",
+    "title": "Watch It Run | Cofounder Docs",
+    "description": "Check what your agent did, what's next on the roadmap, and what it costs, and get help when something breaks."
+  },
+  {
+    "url": "https://app.cofounder.co/install.md",
+    "title": "app.cofounder.co",
+    "description": "Cofounder supplies company context, resources, and capabilities to your own agent. This guide connects your client to Cofounder (https://app.cofounder.co) and signs the user in."
+  },
+  {
+    "url": "https://app.cofounder.co/onboarding/step9",
+    "title": "Cofounder OS",
+    "description": "The dashboard for Cofounder OS By continuing you agree to our and ."
+  },
+  {
+    "url": "https://docs.cofounder.co/guide/meetings",
+    "title": "Meetings | Cofounder Docs",
+    "description": "Book sales calls and follow-ups with your CRM contacts on a teammate's Google Calendar."
+  },
+  {
+    "url": "https://app.cofounder.co/signup",
+    "title": "Cofounder OS",
+    "description": "The dashboard for Cofounder OS Continue with Google Continue with GitHub Continue with Email"
+  },
+  {
+    "url": "https://docs.cofounder.co/get-started/after-onboarding",
+    "title": "What Happens After Onboarding | Cofounder Docs",
+    "description": "Web App What Happens After Onboarding Understand what Cofounder sets up during onboarding and how your workspace is organized once you are ready to start work."
+  },
+  {
+    "url": "https://docs.cofounder.co/reference",
+    "title": "Reference | Cofounder Docs",
+    "description": "How one operation is named in MCP, the CLI, and the API, how to sign in on each, and where to find every command."
+  },
+  {
+    "url": "https://docs.cofounder.co/migrating-from-web-app",
+    "title": "Migrating from the Web App | Cofounder Docs",
+    "description": "Used Cofounder 2 or Cofounder Canvas? Your account and companies carry over, and your own agent now runs them through MCP or the CLI."
+  },
+  {
+    "url": "https://cofounder.co/_next/static/media/99e609270109b47d-s.p.16-z~2sp29ex6.woff2",
+    "title": "cofounder.co",
+    "description": "wOF2 'D ^\\&\u00ec L \u2020R \u2020V `\u201eX \u2039x\u00edh \u201e2 6 $ \u02c6` \u0192: \u2030i L%\u00e3\u02dc\u2022x ^z9DQ*H\u00c7 E\u00e5$\u2122\u00fd\u00ff\u00a7 N\u2020\u00d82 \u00aa\u00b8\u00bfP \u00d2\u00f6P\u00de\u00db#0>'9!\u00ca\\\u00a6 3\u00ef\u00bfu+\u00dde\u00e4\u00b5pQtw\u00a3\u00a8,\u00b9\u00ac2 \u20215\u00ee\u00f9\u00e6\u00ab\u00ddr\u00f4,\u00f3\u00d3\u00c8+ \u00fdW\u00f44\u00cb \u00d1\u00d1^\u00b8 \u00fc%\u00f0\u2019#4\u00f6I.Q\u00b4FV\u00cf\u00de \u00d8 \u00b1 Q\u00c7 RqhT\u201e\u017d}a B\"\u00ec \u00fc6\u00ff i`$* \u0160 \u201a \u20ac H\\\"E\u00bc b\u201a\u00f6\u00ac\u00d9\u00abV\u00df\\\u00be\u00f7 \u00e5\u00e6\u00de\\\u2020\u00ba\u02c6r\u00f1z{\u00db_\u00c5\u00ab\u00ed\u00a5\u00fc\u00f3\u00fd\u00c5\u00ce\u00fd \u00bcf\u00d1 \u00c7Ia \u2019P`a\u00ea 7\u00ef^ \u00aa\u201dnw\u00f5 D \u00f8Y\u00a5_ \u00fc ..."
+  },
+  {
+    "url": "https://docs.cto.cofounder.co/advanced/mcp-apps-prompts-resources",
+    "title": "MCP Beyond Tools",
+    "description": "Company app views, readable guides and company data, slash-command prompts, event notifications, and richer results from the Cofounder MCP, alongside its ..."
+  },
+  {
+    "url": "https://docs.cto.cofounder.co/cli/advanced/api-keys-and-scripting",
+    "title": "API Keys and Scripting | Cofounder Docs",
+    "description": "Mint API keys for agents and automation, authenticate with COFOUNDER_API_TOKEN, and script the CLI with --json."
+  },
+  {
+    "url": "https://docs.cto.cofounder.co/get-started/how-your-agent-works",
+    "title": "How Your Agent Works",
+    "description": "What your agent does with CofounderOS through MCP or the CLI: which company it picks, which guides it reads, what it asks you before acting, and how it ..."
+  },
+  {
+    "url": "https://docs.cofounder.co/cookbook/run-a-company-end-to-end",
+    "title": "Run a Company End to End",
+    "description": "If you use MCP, connect your agent and skip the CLI. With the CLI, run cofounder auth signup --email you@acme.com for a new account (pass the password with ..."
+  },
+  {
+    "url": "https://cofounder.co/guides/cofounder-founder-guide.pdf",
+    "title": "How To Start A Company",
+    "description": "Introduction. 2. Come up with a spec. 3. Create a repository. 4. Set Up Deployments. 5. Secret Management. 6. Start Building: Scaffold Your App."
+  },
+  {
+    "url": "https://cofounder.co/resources/a-day-in-the-life-of-the-worlds-most-ai-forward-company",
+    "title": "A Day in the Life of the World's Most AI Forward Company",
+    "description": "At General Intelligence, we pride ourselves at being AI forward to a degree that other companies do not. We spend an outsized amount on ..."
+  }
+]

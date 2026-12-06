@@ -1,0 +1,101 @@
+/* Cofounder design tokens — extracted from cofounder.co (extract-design-system + Playwright computed-style crawl + Firecrawl branding) */
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;460;500;530;600&display=swap");
+@font-face {
+  font-family: "departureMono";
+  src: url("https://cdn.jsdelivr.net/gh/rektdeckard/departure-mono@main/public/assets/DepartureMono-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+
+:root {
+  /* Fonts — "neoris" is a licensed face; Inter is the open fallback */
+  --font-sans: "neoris", "TT Neoris Trial Variable", "Inter", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --font-pixel: "departureMono", "IBM Plex Mono", monospace;
+  --font-serif-logo: "neoris", Georgia, serif;
+
+  /* Surfaces */
+  --color-surface: #f5f5f2;           /* page background */
+  --color-surface-raised: #fbfbf8;    /* cards */
+  --color-surface-sunken: #f1f1ee;    /* secondary button / chips */
+  --color-surface-muted: #e7e7e3;
+  --color-white: #ffffff;
+  --color-border-light: #e8e7e6;
+  --color-border: rgba(32, 32, 32, 0.1);
+  --color-border-strong: rgba(32, 32, 32, 0.2);
+
+  /* Ink (warm near-black at stepped opacity) */
+  --color-ink: #262323;
+  --color-ink-solid: #202020;
+  --color-foreground: #171717;
+  --ink-90: rgba(38, 35, 35, 0.89);
+  --ink-80: rgba(38, 35, 35, 0.8);
+  --ink-70: rgba(38, 35, 35, 0.7);
+  --ink-50: rgba(38, 35, 35, 0.5);
+  --ink-40: rgba(38, 35, 35, 0.4);
+  --ink-12: rgba(38, 35, 35, 0.12);
+  --ink-btn: #383838;
+
+  /* Brand + feature */
+  --color-sky: #1a6fd1;
+  --color-sky-light: #3d8ee6;
+  --color-success: #34a853;
+  --color-amber: #f59e0b;
+  --color-orange: #ff672f;
+  --color-lime: #a8db91;
+  --color-neutral: #bfbfbf;
+
+  /* Type scale (px values measured on site) */
+  --text-display: 46px;   /* h1, lh 1.15 */
+  --text-h2: 40px;        /* lh 46px */
+  --text-h3: 24px;
+  --text-h4: 20px;        /* tracking -0.4px */
+  --text-body: 15px;      /* weight 460, lh 21-22.5px, tracking .01em */
+  --text-sm: 13px;
+  --text-xs: 12px;
+  --text-2xs: 11px;
+  --text-micro: 10px;
+  --text-pixel: 26px;     /* departureMono, tracking .3em */
+  --weight-regular: 400;
+  --weight-book: 460;
+  --weight-medium: 500;
+  --weight-semibold: 530;
+  --tracking-body: 0.01em;
+
+  /* Spacing — 4px base */
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 20px;
+  --space-6: 24px; --space-8: 32px; --space-10: 40px; --space-16: 64px; --space-24: 96px;
+
+  /* Radius */
+  --radius-hair: 0.3px;  /* pixel-art cells */
+  --radius-xs: 3px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;      /* buttons */
+  --radius-xl: 12px;     /* cards */
+  --radius-2xl: 16px;
+  --radius-full: 9999px;
+
+  /* Shadows — layered, tactile */
+  --shadow-btn-dark: 0 0 0 1px rgba(64,64,64,.12), inset 0 2px 0 rgba(255,255,255,.24), inset 0 -.5px 2px rgba(0,0,0,.25), 0 2px 8px rgba(0,0,0,.03), 0 3px 4px rgba(0,0,0,.16);
+  --shadow-btn-light: 0 2px 3px rgba(0,0,0,.06), inset 0 0 .357px 1.5px rgba(255,255,255,.35), inset 0 2px 0 #fff;
+  --shadow-btn-pressed: inset 0 -1px 0 rgba(0,0,0,.12), inset 0 -1px 2px rgba(0,0,0,.1), inset 0 1px 1px rgba(255,255,255,.24);
+  --shadow-card: inset 0 0 0 .83px #fff, 0 0 0 .83px rgba(0,0,0,.08), 0 4px 12px rgba(0,0,0,.06);
+  --shadow-card-lg: inset 0 2px 1px #fff, inset 0 0 0 .93px #fff, 0 0 0 .93px rgba(0,0,0,.08), 0 4px 8px rgba(0,0,0,.03), 0 9px 8px rgba(0,0,0,.02);
+  --shadow-float: 0 0 0 .67px rgba(0,0,0,.08), 0 0 13.4px rgba(0,0,0,.02), 0 13.4px 13.4px rgba(0,0,0,.01), 0 4px 6px rgba(0,0,0,.02), 0 2px 5.4px rgba(0,0,0,.03), inset 0 0 0 .67px #fff;
+  --shadow-glass: inset 0 1px 1px rgba(255,255,255,.6), inset 0 -1px 2px rgba(0,0,0,.1), 0 0 0 1px rgba(255,255,255,.5), 0 3px 8px rgba(0,0,0,.15);
+  --shadow-focus: inset 0 0 .357px 1.5px rgba(255,255,255,.35), inset 0 2px 0 #fff, 0 0 2px rgba(0,0,0,.25), 0 0 0 4px rgba(232,231,230,.32);
+  --shadow-inset-well: inset 0 0 0 1px #fff, inset 1px 1px 4px rgba(0,0,0,.12), inset -2px -2px 3px rgba(255,255,255,.7);
+
+  /* Motion */
+  --ease-standard: cubic-bezier(.4, 0, .2, 1);
+  --ease-out: cubic-bezier(0, 0, .2, 1);
+  --ease-out-quint: cubic-bezier(.23, 1, .32, 1);
+  --ease-out-expo: cubic-bezier(.22, 1, .36, 1);
+  --dur-instant: 80ms; --dur-fast: 150ms; --dur-base: 200ms; --dur-slow: 300ms; --dur-reveal: 600ms;
+
+  /* Layout */
+  --container: 1100px;
+  --container-narrow: 720px;
+  --container-wide: 1440px;
+  --nav-height: 64px;
+}

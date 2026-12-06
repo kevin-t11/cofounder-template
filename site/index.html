@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cofounder Design System</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="nav" id="nav">
+    <a href="#" class="logo" aria-label="Cofounder"></a>
+    <div class="nav-links">
+      <div class="seg"><a href="#">How to</a><a href="#color">Color</a><a href="#type">Type</a><a href="#tokens">Tokens</a><a href="#components">Components</a></div>
+      <a class="nav-link" href="#patterns">Patterns</a>
+      <a class="btn btn-light btn-sm" href="#components">Run a company</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="ground-px"></div>
+    <div class="hero-inner">
+      <h1>The Cofounder design system, extracted.</h1>
+      <p>Warm off-white surfaces, ink at stepped opacities, tactile layered shadows, a pixel-mono accent face and sky-blue brand moments.</p>
+      <div class="actions">
+        <a class="btn btn-light" href="#components">Browse components</a>
+        <button class="btn btn-glass" data-copy="@import 'design-system/tokens.css';">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="5" y="5" width="8" height="8" rx="1.5"/><path d="M3 10.5V4a1 1 0 0 1 1-1h6.5"/></svg>
+          Copy token import
+        </button>
+      </div>
+    </div>
+    <div class="task-stack">
+      <div class="task"><span class="dot"></span>Task Completed <b>Marketing Campaign</b></div>
+      <div class="task"><span class="dot"></span>Task Completed <b>New webpage</b></div>
+      <div class="task"><span class="dot amber running"></span>Task running <b>bug fix</b></div>
+    </div>
+  </header>
+
+  <main>
+    <!-- COLOR -->
+    <section class="section" id="color">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">01 — Color</span>
+          <h2>Warm neutrals. <span>Ink, never pure black.</span></h2>
+          <p>Measured from computed styles across 11 page templates. Text uses a warm ink (#262323) at stepped opacities instead of separate grays.</p>
+        </div>
+        <div class="grid g6 reveal" id="swatches"></div>
+        <p class="label" style="margin:28px 0 10px">Ink opacity ramp — text hierarchy</p>
+        <div class="ink-ramp reveal" id="ink"></div>
+      </div>
+    </section>
+
+    <!-- TYPE -->
+    <section class="section" id="type">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">02 — Typography</span>
+          <h2>Neoris for voice. <span>Departure Mono for numbers.</span></h2>
+          <p>Body sits at an unusual 460 weight with +0.01em tracking. Pixel-mono handles prices and counters; IBM Plex Mono handles UI metadata.</p>
+        </div>
+        <div class="card card-lg reveal">
+          <div class="type-row"><div class="spec">Display / 46 / 1.15<br>neoris 400</div><div style="font-size:46px;line-height:1.15;color:var(--color-foreground)">Run an entire company with AI</div></div>
+          <div class="type-row"><div class="spec">H2 / 40 / 46<br>neoris 400</div><div style="font-size:40px;line-height:46px;color:var(--color-foreground)">Put your agents to work.</div></div>
+          <div class="type-row"><div class="spec">H3 / 24 / 27.6<br>neoris 460</div><div style="font-size:24px;line-height:27.6px;color:var(--color-foreground)">Cofounder launches a company with you</div></div>
+          <div class="type-row"><div class="spec">H4 / 20 / 24 / −0.4<br>neoris 460</div><div style="font-size:20px;line-height:24px;letter-spacing:-.4px;color:var(--color-foreground)">Agentic departments</div></div>
+          <div class="type-row"><div class="spec">Body / 15 / 22.5<br>neoris 460 · ink-80</div><p style="max-width:560px">Give Cofounder the product you built. It turns that context into the positioning, brand, website, and launch materials you need to go to market.</p></div>
+          <div class="type-row"><div class="spec">Small / 13 / 18.2<br>neoris 460 · ink-50</div><p style="font-size:13px;color:var(--ink-50)">Agents work alongside you, requiring approval when potentially dangerous actions are taken.</p></div>
+          <div class="type-row"><div class="spec">Pixel / 26 / +0.3em<br>departureMono</div><div class="pixel" style="font-size:26px;letter-spacing:.3em;color:var(--color-foreground)">10,650 $40</div></div>
+          <div class="type-row"><div class="spec">Mono / 12 / 16<br>IBM Plex Mono</div><div class="mono" style="font-size:12px;color:var(--ink-70)">1.1 Business positioning · 2.0 — Grow · npx cofounder init</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOKENS -->
+    <section class="section" id="tokens">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">03 — Tokens</span>
+          <h2>Radius, depth, space, motion.</h2>
+          <p>Shadows are the signature: stacked hairline rings, a white inner highlight and soft drop — surfaces feel pressed out of paper.</p>
+        </div>
+        <p class="label" style="margin-bottom:10px">Radius</p>
+        <div class="grid g6 reveal" id="radii"></div>
+        <p class="label" style="margin:32px 0 10px">Elevation</p>
+        <div class="grid g4 reveal" id="shadows"></div>
+        <div class="grid g2" style="margin-top:32px">
+          <div class="card reveal"><p class="label" style="margin-bottom:14px">Spacing — 4px base</p><div class="grid" id="space" style="gap:8px"></div></div>
+          <div class="card reveal"><p class="label" style="margin-bottom:14px">Motion — click a track</p><div class="grid" id="motion" style="gap:10px"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPONENTS -->
+    <section class="section" id="components">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">04 — Components</span>
+          <h2>Primitives. <span>Built only from tokens.</span></h2>
+        </div>
+        <div class="grid g2">
+          <div class="card card-lg reveal">
+            <h3>Buttons</h3>
+            <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:18px">
+              <button class="btn btn-dark">Run a company</button>
+              <button class="btn btn-light">Copy setup prompt</button>
+              <button class="btn btn-ghost">Resources</button>
+              <button class="btn btn-dark" disabled>Disabled</button>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;align-items:center">
+              <button class="btn btn-dark btn-lg">Start in Cofounder</button>
+              <button class="btn btn-light btn-sm">Small</button>
+              <button class="btn btn-link">Estimate your usage</button>
+            </div>
+            <div style="margin-top:12px;padding:14px;border-radius:var(--radius-lg);background:linear-gradient(180deg,#1a6fd1,#3d8ee6);display:flex;gap:10px">
+              <button class="btn btn-light">On brand</button>
+              <button class="btn btn-glass">Glass</button>
+            </div>
+          </div>
+          <div class="card card-lg reveal">
+            <h3>Badges &amp; status</h3>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:18px">
+              <span class="badge success"><span class="dot" style="background:var(--color-success);box-shadow:none"></span>Completed</span>
+              <span class="badge amber"><span class="dot amber running" style="box-shadow:none"></span>Running</span>
+              <span class="badge orange">Requires approval</span>
+              <span class="badge sky">Agent task</span>
+              <span class="badge">User task</span>
+              <span class="badge solid">New</span>
+              <span class="badge pixel-tag">1.0 — Launch</span>
+            </div>
+            <h3 style="margin-top:28px">Tabs</h3>
+            <div class="tabs" role="tablist" style="margin-top:14px">
+              <button role="tab" aria-selected="true">Home</button><button role="tab" aria-selected="false">Company</button><button role="tab" aria-selected="false">Work</button><button role="tab" aria-selected="false">Context</button>
+            </div>
+          </div>
+          <div class="card card-lg reveal">
+            <h3>Inputs</h3>
+            <div class="grid" style="margin-top:18px;gap:14px">
+              <div class="field"><label for="co">Company name</label><input class="input" id="co" placeholder="Acme Robotics" /></div>
+              <div class="prompt">
+                <textarea placeholder="Ask cofounder to spin up new tasks agents..."></textarea>
+                <div class="row"><span class="badge">Strategy</span><button class="btn btn-dark btn-sm" data-toast="Task created">Send</button></div>
+              </div>
+              <div style="display:flex;gap:20px;align-items:center">
+                <label class="check"><input type="checkbox" checked /> Human in the loop</label>
+                <span class="check"><button class="toggle" aria-pressed="true" aria-label="Auto-approve"></button> Auto-approve</span>
+              </div>
+            </div>
+          </div>
+          <div class="card card-lg reveal">
+            <h3>Task list</h3>
+            <div class="task-list" style="margin-top:18px">
+              <div class="task-item"><span class="ic" style="background:var(--color-amber)">01</span>Initial Idea<span class="sub">User task</span></div>
+              <div class="task-item"><span class="ic" style="background:var(--color-sky)">02</span>Connect Product Context<span class="sub">Agent task</span></div>
+              <div class="task-item"><span class="ic" style="background:var(--color-orange)">03</span>Incorporate LLC<span class="badge orange" style="margin-left:auto">Requires approval</span></div>
+              <div class="task-item"><span class="ic" style="background:var(--color-success)">04</span>Logo &amp; Brand Spec<span class="sub">Agent task</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PATTERNS -->
+    <section class="section" id="patterns">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">05 — Patterns</span>
+          <h2>Keep building the product. <span>Put Cofounder to work on the company.</span></h2>
+        </div>
+
+        <div class="grid g2 reveal" style="align-items:start">
+          <div>
+            <span class="badge pixel-tag">1.0 — Launch</span>
+            <h3 style="font-size:24px;line-height:28px;margin:14px 0 10px">Cofounder launches a company with you</h3>
+            <p style="color:var(--ink-70);margin-bottom:20px">Stepper pattern from the homepage: numbered mono index, ink-40 inactive, orange active marker.</p>
+            <div class="steps" id="steps" role="tablist">
+              <button role="tab" aria-selected="true"><span>1.1</span>Business positioning</button>
+              <button role="tab" aria-selected="false"><span>1.2</span>Brand identity</button>
+              <button role="tab" aria-selected="false"><span>1.3</span>Marketing website</button>
+              <button role="tab" aria-selected="false"><span>1.4</span>Launch content</button>
+            </div>
+          </div>
+          <div class="step-panel" id="step-panel"></div>
+        </div>
+
+        <div class="grid g3 reveal" style="margin-top:56px">
+          <div class="card metric"><span class="label">Sign ups</span><div class="val">211</div><span class="delta">+34%</span><div class="spark" data-spark></div></div>
+          <div class="card metric"><span class="label">Daily active users</span><div class="val">9,262</div><span class="delta">+8%</span><div class="spark" data-spark></div></div>
+          <div class="card metric"><span class="label">Monthly active users</span><div class="val">44,264</div><span class="delta">+37%</span><div class="spark" data-spark></div></div>
+        </div>
+
+        <div class="grid g2 reveal" style="margin-top:56px;align-items:start">
+          <div class="card email">
+            <div class="email-head"><span class="dot" style="background:var(--color-sky);box-shadow:none"></span>Email Preview</div>
+            <div class="email-row"><span>To</span><span>Sarah Chen · sarah@acme.com</span></div>
+            <div class="email-row"><span>From</span><span>Tanner Holloway</span></div>
+            <div class="email-row"><span>Subject</span><span style="color:var(--color-foreground)">Thought you could use Cofounder for Acme</span></div>
+            <div class="email-body"><p>Hey Sarah,</p><p>I’ve been following how quickly your team at Acme has been shipping — going from a single product to a full suite in under a year is seriously impressive.</p><div><button class="btn btn-light btn-sm">View details</button></div></div>
+          </div>
+          <div class="card card-lg price-card">
+            <span style="color:var(--color-foreground)">Cofounder</span>
+            <div class="price-art"></div>
+            <span class="label" style="font-size:13px">Per company</span>
+            <div class="price"><span class="cur">$</span><span class="amt">40</span><span class="label" style="font-size:13px">/ month</span></div>
+            <ul class="checklist" id="checks"></ul>
+            <button class="btn btn-dark" style="width:100%;justify-content:center;margin-top:22px">Run a company</button>
+          </div>
+        </div>
+
+        <div class="reveal" style="margin-top:56px;max-width:760px">
+          <details open><summary>What does Cofounder cost?</summary><p>$40 per month per company, including $40 in usage credits each month. Unused credits roll over.</p></details>
+          <details><summary>Do I need my own AI agent subscription?</summary><p>Yes — your Claude, Codex, or other agent subscription is separate. Services draw from your credit balance.</p></details>
+          <details><summary>Can agents take actions without me?</summary><p>Potentially dangerous actions require approval. You stay in control of what goes live.</p></details>
+        </div>
+
+        <div class="cta reveal" style="margin-top:72px">
+          <h3>Put your agents to work.</h3>
+          <p>Bring your company context and start with one concrete task.</p>
+          <a class="btn btn-light" href="#">Start in Cofounder</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot">
+      <div><a class="logo" href="#" aria-label="Cofounder"></a><p class="label" style="margin-top:14px;max-width:260px">Design tokens extracted from cofounder.co for reference. Not affiliated.</p></div>
+      <div><h5>System</h5><a href="#color">Color</a><a href="#type">Typography</a><a href="#tokens">Tokens</a></div>
+      <div><h5>Build</h5><a href="#components">Components</a><a href="#patterns">Patterns</a></div>
+      <div><h5>Files</h5><a href="../design-system/tokens.css">tokens.css</a><a href="../design-system/tokens.json">tokens.json</a></div>
+    </div>
+  </footer>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>

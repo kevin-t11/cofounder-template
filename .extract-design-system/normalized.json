@@ -1,0 +1,45 @@
+{
+  "source": {
+    "url": "https://cofounder.co/",
+    "extractedAt": "2026-12-06T07:31:25.115Z",
+    "extractor": "dembrandt"
+  },
+  "colors": {
+    "palette": [],
+    "cssVariables": {}
+  },
+  "typography": {
+    "headingFont": "neoris",
+    "bodyFont": "neoris"
+  },
+  "spacing": {
+    "scale": [
+      "2px",
+      "2.8px",
+      "3px",
+      "4px",
+      "4.192px",
+      "5px",
+      "6px",
+      "8px",
+      "9px",
+      "10px",
+      "11.944px",
+      "12px",
+      "16px",
+      "18px",
+      "20px",
+      "24px",
+      "28px",
+      "32px",
+      "40px",
+      "96px"
+    ]
+  },
+  "radius": {
+    "scale": []
+  },
+  "shadows": {
+    "scale": []
+  }
+}
