@@ -1,26 +1,350 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* Cofounder design system — tokens and component classes taken from cofounder.co's own Tailwind build.
+   Light values mirror the live site; dark values are the derived dark theme. */
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@font-face {
+  font-family: "neoris";
+  src: url("https://cofounder.co/_next/static/media/tt_neoris_variable-s.p.02vyesvbztyls.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: "neoris", var(--font-inter), system-ui, sans-serif;
+  --font-neoris: "neoris", var(--font-inter), system-ui, sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, monospace;
+  --font-pixel: var(--font-departure), var(--font-plex-mono), monospace;
+
+  --color-*: initial;
+  --color-transparent: transparent;
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  /* Surfaces (site names) */
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+  --color-surface-darker: var(--surface-darker);
+  --color-surface-sunken: var(--surface-sunken);
+  --color-border-light: var(--border-light);
+  /* Aliases used by the component library */
+  --color-raised: var(--surface-raised);
+  --color-sunken: var(--surface-sunken);
+  --color-muted: var(--surface-darker);
+  --color-elevated: var(--elevated);
+  --color-line-light: var(--border-light);
+  --color-line: rgb(var(--ink-ui-rgb) / 0.1);
+  --color-line-strong: rgb(var(--ink-ui-rgb) / 0.2);
+
+  /* Ink — warm text ramp (site names) */
+  --color-ink: rgb(var(--ink-rgb) / 0.8);
+  --color-ink-strong: rgb(var(--ink-rgb) / 0.85);
+  --color-ink-strongest: rgb(var(--ink-rgb) / 0.9);
+  --color-ink-muted: rgb(var(--ink-rgb) / 0.7);
+  --color-ink-faint: rgb(var(--ink-rgb) / 0.5);
+  --color-ink-ui: rgb(var(--ink-ui-rgb) / 0.8);
+  --color-ink-ui-strong: rgb(var(--ink-ui-rgb) / 0.9);
+  --color-ink-ui-muted: rgb(var(--ink-ui-rgb) / 0.6);
+  --color-ink-ui-faint: rgb(var(--ink-ui-rgb) / 0.4);
+  --color-ink-ui-subtle: rgb(var(--ink-ui-rgb) / 0.2);
+  --color-ink-ui-tint: rgb(var(--ink-ui-rgb) / 0.05);
+  --color-ink-ui-solid: rgb(var(--ink-ui-rgb));
+  --color-ink-navy: var(--ink-navy);
+  --color-foreground: rgb(var(--fg-rgb));
+  --color-on-dark: rgb(255 255 255 / 0.9);
+  --color-ink-button: var(--ink-button);
+  --color-on-ink-button: var(--on-ink-button);
+
+  /* Brand + feature */
+  --color-sky: var(--sky);
+  --color-sky-deep: #1a6fd1;
+  --color-sky-pale: #dae9fb;
+  --color-link: #29bcff;
+  --color-success: var(--success);
+  --color-success-ink: var(--success-ink);
+  --color-amber: var(--amber);
+  --color-amber-ink: var(--amber-ink);
+  --color-orange: var(--orange);
+  --color-orange-ink: var(--orange-ink);
+  --color-red: #e5484d;
+  --color-lime: #a8db91;
+  --color-neutral: var(--neutral);
+  --color-grass: var(--grass);
+  --color-grass-dark: var(--grass-dark);
+
+  /* Type scale (measured on cofounder.co) */
+  --text-display: 46px;
+  --text-display--line-height: 108%;
+  --text-h2: 40px;
+  --text-h2--line-height: 115%;
+  --text-h3: 36px;
+  --text-h3--line-height: 112%;
+  --text-h3--letter-spacing: 0.32px;
+  --text-h4: 20px;
+  --text-h4--line-height: 22px;
+  --text-h4--letter-spacing: -0.4px;
+  --text-lead: 16px;
+  --text-lead--line-height: 140%;
+  --text-body: 15px;
+  --text-body--line-height: 140%;
+  --text-body--letter-spacing: 0.15px;
+  --text-sm: 13px;
+  --text-sm--line-height: 140%;
+  --text-xs: 12px;
+  --text-xs--line-height: 16.8px;
+  --text-2xs: 11px;
+  --text-2xs--line-height: 15.4px;
+  --text-micro: 10px;
+  --text-micro--line-height: 15px;
+  --text-pixel: 26px;
+  --text-pixel--line-height: 26px;
+  --text-pixel--letter-spacing: 0.3em;
+
+  --font-weight-book: 460;
+  --font-weight-semibold: 530;
+  --tracking-body: 0.15px;
+  --tracking-eyebrow: 0.12em;
+
+  --radius-hair: 0.3px;
+  --radius-xs: 3px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-card: 10px;
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+  --radius-3xl: 20px;
+
+  --shadow-btn-dark: var(--sh-btn-dark);
+  --shadow-btn-light: var(--sh-btn-light);
+  --shadow-btn-pressed: var(--sh-btn-pressed);
+  --shadow-card: var(--sh-card);
+  --shadow-card-lg: var(--sh-card-lg);
+  --shadow-float: var(--sh-float);
+  --shadow-report: var(--sh-report);
+  --shadow-glass: inset 0 -1px rgb(0 0 0 / 0.12), inset 0 -1px 2px rgb(0 0 0 / 0.1), inset 0 1px 1px rgb(255 255 255 / 0.24);
+  --shadow-focus: var(--sh-focus);
+  --shadow-well: var(--sh-well);
+  --shadow-input: var(--sh-input);
+  --shadow-input-focus: var(--sh-input-focus);
+  --shadow-input-error: inset 0 0 0 1px var(--orange), 0 0 0 4px rgb(255 103 47 / 0.14);
+  --shadow-mini-btn: inset 0 -0.5px rgb(0 0 0 / 0.12), inset 0 -1px 2px rgb(0 0 0 / 0.1), inset 0 1px 1px rgb(255 255 255 / 0.24);
+
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --ease-out-quint: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --container-site: 1100px;
+  --container-wide: 1440px;
+
+  --animate-rise: rise 0.6s var(--ease-out-expo) both;
+  --animate-pulse-dot: pulse-dot 1.4s var(--ease-standard) infinite;
+  --animate-notif: notif-pop 0.52s var(--ease-spring) both;
+  --animate-shimmer: shimmer 2.8s infinite;
+  --animate-sheet: sheet-in 0.45s var(--ease-out-quint) both;
+  --animate-fade: fade-in 0.3s var(--ease-out) both;
+  --animate-loader: loader 6s linear both;
+  --animate-drift: drift 60s linear infinite alternate;
+
+  @keyframes rise { from { opacity: 0; transform: translateY(8px); } }
+  @keyframes pulse-dot { 50% { opacity: 0.35; } }
+  @keyframes notif-pop { from { opacity: 0; transform: translateY(10px) scale(0.92); } }
+  @keyframes shimmer { 0% { background-position: 0 0; } 80%, to { background-position: 100% 0; } }
+  @keyframes sheet-in { from { transform: translateX(calc(100% + 24px)); } }
+  @keyframes fade-in { from { opacity: 0; } }
+  @keyframes loader { from { width: 0; } to { width: 100%; } }
+  @keyframes drift { to { transform: translateX(60px); } }
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+:root {
+  color-scheme: light;
+  --surface: #f5f5f2; --surface-raised: #fbfbf8; --surface-darker: #e7e7e3; --surface-sunken: #f1f1ee; --elevated: #ffffff;
+  --border-light: #e8e7e6;
+  --ink-rgb: 38 35 35; --ink-ui-rgb: 32 32 32; --fg-rgb: 23 23 23; --ink-navy: rgb(18 32 56 / 0.8);
+  --ink-button: #383838; --on-ink-button: #fefefe;
+  --sky: #1a6fd1; --success: #34a853; --success-ink: #1f7a3a; --amber: #f59e0b; --amber-ink: #9a5b00;
+  --orange: #ff672f; --orange-ink: #b8401a; --neutral: #bfbfbf; --grass: #5aa63f; --grass-dark: #3f8a30;
+  --cloud: #ffffff; --cloud-shade: #e4f1fd;
+  --gradient-hero: linear-gradient(180deg, #1a6fd1 0%, #2f86e6 50%, #7dbaf2 100%);
+  --gradient-panel: linear-gradient(180deg, #2f86e6, #8cc2f2);
+  --gradient-cta: linear-gradient(180deg, #1a6fd1, #6fb1f0);
+
+  /* component recipes */
+  --cta-dark-bg: linear-gradient(#2020201a 0 100%), linear-gradient(#4f4f4f 0%, #202020d9 100%);
+  --cta-dark-hover-bg: linear-gradient(#202020cc 0 100%), linear-gradient(#4f4f4f 0%, #202020d9 100%);
+  --cta-dark-border: #383838;
+  --cta-dark-text: rgb(255 255 255 / 0.9);
+  --light-btn-bg: #f5f5f2; --light-btn-hover: #ededea;
+  --light-btn-shadow: 0 2px 3px #0000000f, inset 0 0 0.357px 1.5px #ffffff59, inset 0 2px #fff;
+  --tile-bg: #f3f3f0;
+  --tile-shadow: inset 0 0 0 1px #fff, inset 1px 1px 4px #0000001f, inset -2px -2px 3px #ffffffb3;
+  --frame-shadow: inset 0 0 0.357px 1.5px #ffffff59, inset 0 2px #fff, 0 0 2px #00000040, 0 0 0 4px #e8e7e652;
+  --row-card-bg: rgb(255 255 255 / 0.6); --row-card-hover: rgb(255 255 255 / 0.9);
+  --row-card-shadow: inset 0 1px 0 rgb(255 255 255 / 0.8);
+  --sheet-bg: rgba(247, 247, 243, 0.68);
+
+  --sh-btn-dark: 0 0 0 1px #4040401f, inset 0 2px #ffffff3d, inset 0 -0.5px 2px #00000040, 0 2px 8px #00000008, 0 3px 4px #00000029;
+  --sh-btn-light: 0 0 0 1px rgb(0 0 0 / 0.06), 0 2px 3px rgb(0 0 0 / 0.06), inset 0 0 0.357px 1.5px rgb(255 255 255 / 0.35), inset 0 2px 0 #fff;
+  --sh-btn-pressed: inset 0 -1px 0 rgb(0 0 0 / 0.12), inset 0 -1px 2px rgb(0 0 0 / 0.1), inset 0 1px 1px rgb(255 255 255 / 0.24);
+  --sh-card: inset 0 0 0 0.83px #fff, 0 0 0 0.83px rgb(0 0 0 / 0.08), 0 4px 12px rgb(0 0 0 / 0.06);
+  --sh-card-lg: inset 0 2px 1px #fff, inset 0 0 0 0.93px #fff, 0 0 0 0.93px rgb(0 0 0 / 0.08), 0 4px 8px rgb(0 0 0 / 0.03), 0 9px 8px rgb(0 0 0 / 0.02);
+  --sh-float: 0 0 0 0.67px rgb(0 0 0 / 0.08), 0 0 13.4px rgb(0 0 0 / 0.02), 0 13.4px 13.4px rgb(0 0 0 / 0.01), 0 4px 6px rgb(0 0 0 / 0.02), 0 2px 5.4px rgb(0 0 0 / 0.03), inset 0 0 0 0.67px #fff;
+  --sh-report: 0 0 0 1px rgb(0 0 0 / 0.08), 0 0 20px rgb(0 0 0 / 0.03), 0 36px 28px rgb(0 0 0 / 0.02), 0 25px 25px rgb(0 0 0 / 0.02), 0 15px 15px rgb(0 0 0 / 0.02), inset 0 0 0 1px #fff;
+  --sh-focus: inset 0 0 0.357px 1.5px rgb(255 255 255 / 0.35), inset 0 2px 0 #fff, 0 0 2px rgb(0 0 0 / 0.25), 0 0 0 4px rgb(232 231 230 / 0.6);
+  --sh-well: inset 0 0 0 1px #fff, inset 1px 1px 4px rgb(0 0 0 / 0.12), inset -2px -2px 3px rgb(255 255 255 / 0.7);
+  --sh-input: inset 0 0 0 1px rgb(32 32 32 / 0.1), 0 1px 2px rgb(0 0 0 / 0.03);
+  --sh-input-focus: inset 0 0 0 1px rgb(32 32 32 / 0.2), 0 0 0 4px rgb(232 231 230 / 0.8);
+}
+
+.dark {
+  color-scheme: dark;
+  --surface: #121110; --surface-raised: #1a1918; --surface-darker: #2a2826; --surface-sunken: #1d1c1a; --elevated: #232220;
+  --border-light: #2a2826;
+  --ink-rgb: 241 238 232; --ink-ui-rgb: 245 243 239; --fg-rgb: 247 245 241; --ink-navy: rgb(214 226 245 / 0.85);
+  --ink-button: #f1eee8; --on-ink-button: #1a1918;
+  --sky: #4d97ec; --success: #45c06a; --success-ink: #86e0a2; --amber: #f7b03a; --amber-ink: #f8c973;
+  --orange: #ff7a47; --orange-ink: #ff9f7a; --neutral: #6b6966; --grass: #2f5e2a; --grass-dark: #234a20;
+  --cloud: #5c7393; --cloud-shade: #455a78;
+  --gradient-hero: linear-gradient(180deg, #050d1c 0%, #0c2347 55%, #1d4677 100%);
+  --gradient-panel: linear-gradient(180deg, #0c2347, #2a5a93);
+  --gradient-cta: linear-gradient(180deg, #0c2347, #1f5596);
+
+  --cta-dark-bg: linear-gradient(180deg, #faf8f4 0%, #e4e1db 100%);
+  --cta-dark-hover-bg: linear-gradient(180deg, #ffffff 0%, #ecE9e3 100%);
+  --cta-dark-border: rgb(255 255 255 / 0.5);
+  --cta-dark-text: #1a1918;
+  --light-btn-bg: #232220; --light-btn-hover: #2c2a28;
+  --light-btn-shadow: 0 0 0 1px rgb(255 255 255 / 0.06), inset 0 1px 0 rgb(255 255 255 / 0.08), 0 2px 4px rgb(0 0 0 / 0.45);
+  --tile-bg: #1b1a18;
+  --tile-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.05), inset 1px 1px 4px rgb(0 0 0 / 0.6);
+  --frame-shadow: inset 0 1px 0 rgb(255 255 255 / 0.05), 0 0 0 1px rgb(255 255 255 / 0.08), 0 0 0 4px rgb(255 255 255 / 0.03), 0 20px 50px rgb(0 0 0 / 0.4);
+  --row-card-bg: rgb(255 255 255 / 0.04); --row-card-hover: rgb(255 255 255 / 0.08);
+  --row-card-shadow: inset 0 1px 0 rgb(255 255 255 / 0.04);
+  --sheet-bg: rgba(26, 25, 24, 0.78);
+
+  --sh-btn-dark: 0 0 0 1px rgb(255 255 255 / 0.2), inset 0 1px 0 #fff, inset 0 -1px 2px rgb(0 0 0 / 0.18), 0 3px 8px rgb(0 0 0 / 0.45);
+  --sh-btn-light: 0 0 0 1px rgb(255 255 255 / 0.09), inset 0 1px 0 rgb(255 255 255 / 0.08), 0 2px 4px rgb(0 0 0 / 0.45);
+  --sh-btn-pressed: inset 0 1px 3px rgb(0 0 0 / 0.35);
+  --sh-card: inset 0 1px 0 rgb(255 255 255 / 0.04), 0 0 0 1px rgb(255 255 255 / 0.07), 0 4px 12px rgb(0 0 0 / 0.4);
+  --sh-card-lg: inset 0 1px 0 rgb(255 255 255 / 0.05), 0 0 0 1px rgb(255 255 255 / 0.07), 0 10px 28px rgb(0 0 0 / 0.38);
+  --sh-float: inset 0 1px 0 rgb(255 255 255 / 0.05), 0 0 0 1px rgb(255 255 255 / 0.09), 0 8px 20px rgb(0 0 0 / 0.45);
+  --sh-report: inset 0 1px 0 rgb(255 255 255 / 0.05), 0 0 0 1px rgb(255 255 255 / 0.09), 0 24px 48px rgb(0 0 0 / 0.55);
+  --sh-focus: 0 0 0 1px rgb(255 255 255 / 0.28), 0 0 0 4px rgb(255 255 255 / 0.1);
+  --sh-well: inset 0 1px 3px rgb(0 0 0 / 0.55), inset 0 0 0 1px rgb(255 255 255 / 0.05);
+  --sh-input: inset 0 0 0 1px rgb(255 255 255 / 0.1);
+  --sh-input-focus: inset 0 0 0 1px rgb(255 255 255 / 0.24), 0 0 0 4px rgb(255 255 255 / 0.07);
+}
+
+/* Numeric ink opacity helpers: text-ink-80, bg-ink-12 … */
+@utility text-ink-* {
+  color: rgb(var(--ink-rgb) / calc(--value(integer) * 1%));
+}
+@utility bg-ink-* {
+  background-color: rgb(var(--ink-rgb) / calc(--value(integer) * 1%));
+}
+
+/* ---------- Component classes (mirrors cofounder.co) ---------- */
+@utility cta-btn-dark {
+  background: var(--cta-dark-bg);
+  border: 1px solid var(--cta-dark-border);
+  color: var(--cta-dark-text);
+  box-shadow: var(--sh-btn-dark);
+  &:hover { background: var(--cta-dark-hover-bg); }
+}
+@utility btn-light-surface {
+  background: var(--light-btn-bg);
+  border: 1px solid var(--color-line);
+  color: var(--color-foreground);
+  box-shadow: var(--light-btn-shadow);
+  transition: background-color 0.14s ease-out, box-shadow 0.14s ease-out;
+  &:hover { background: var(--light-btn-hover); }
+}
+@utility glass-pill {
+  backdrop-filter: blur(16px);
+  background: linear-gradient(#ffffff29 0%, #ffffff14 100%);
+  border: 1px solid transparent;
+  box-shadow: inset 0 -1px #0000001f, inset 0 -1px 2px #0000001a, inset 0 1px 1px #ffffff3d;
+}
+@utility glass-btn {
+  backdrop-filter: blur(16px) saturate(1.1);
+  background: linear-gradient(#ffffff29 0%, #ffffff14 100%);
+  box-shadow: inset 0 -1px #0000001f, inset 0 -1px 2px #0000001a, inset 0 1px 1px #ffffff3d;
+  color: #fff;
+  &:hover { background: linear-gradient(#ffffff3d 0%, #ffffff29 100%); box-shadow: inset 0 -1px #0000001f, inset 0 -1px 2px #0000001a, inset 0 2px 1px #fff9; }
+}
+@utility notif-glass {
+  backdrop-filter: blur(16px);
+  background: linear-gradient(180deg, rgb(22 69 61 / 0.62) 0%, rgb(22 69 61 / 0.5) 100%);
+  box-shadow: inset 0 -1px #0000001f, inset 0 -1px 2px #0000001a, inset 0 1px 1px #ffffff3d;
+  text-shadow: 0 1px 1px #0003;
+}
+@utility logo-tile {
+  background: var(--tile-bg);
+  border-radius: 10px;
+  box-shadow: var(--tile-shadow);
+}
+@utility logo-pill {
+  background: linear-gradient(#2020201a 0 100%), linear-gradient(#4f4f4f 0%, #202020d9 100%);
+  border: 1px solid #383838;
+  border-radius: 20px;
+  padding: 5px 10px;
+  box-shadow: var(--sh-btn-dark);
+}
+@utility orch-frame {
+  background: var(--surface-sunken);
+  box-shadow: var(--frame-shadow);
+}
+@utility row-card {
+  background: var(--row-card-bg);
+  border: 1px solid var(--color-line);
+  box-shadow: var(--row-card-shadow);
+  &:hover { background: var(--row-card-hover); border-color: var(--color-line-strong); }
+}
+@utility mini-btn {
+  background: linear-gradient(var(--surface-darker), var(--surface));
+  box-shadow: var(--shadow-mini-btn);
+}
+@utility stage-pill {
+  background: var(--surface);
+  box-shadow: 0 0.15px 0 rgb(0 0 0 / 0.2), 0 0.3px 0.3px #fff, 0 0 0.6px rgb(0 0 0 / 0.3), inset 0 0.3px 0.3px rgb(255 255 255 / 0.6), inset 0 -0.3px 0.3px rgb(0 0 0 / 0.05);
+}
+@utility shimmer-text {
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  background-color: rgb(var(--ink-rgb) / 0.3);
+  background-image: linear-gradient(90deg, rgb(var(--ink-rgb) / 0.3), rgb(var(--ink-rgb) / 0.8) 50%, rgb(var(--ink-rgb) / 0.3));
+  background-repeat: no-repeat;
+  background-size: 50px 100%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  margin-inline: -60px;
+  padding-inline: 60px;
+  animation: var(--animate-shimmer);
+}
+@utility dot-grid {
+  background-image: radial-gradient(rgb(var(--ink-ui-rgb) / 0.12) 0.8px, transparent 0.8px);
+  background-size: 10px 10px;
+}
+@utility line-grid {
+  background-image: linear-gradient(rgb(var(--ink-ui-rgb) / 0.06) 1px, transparent 1px), linear-gradient(90deg, rgb(var(--ink-ui-rgb) / 0.06) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-surface font-sans text-body font-book text-ink antialiased;
+    transition: background-color 0.3s var(--ease-out), color 0.3s var(--ease-out);
   }
+  h1, h2, h3, h4 { @apply m-0 font-normal; }
+  p { @apply m-0; }
+  ::selection { background: rgb(26 111 209 / 0.18); }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
 }
